@@ -1,6 +1,6 @@
 # 📊 Sales Prediction using Machine Learning
 
-## 📌 Project Overview
+## 📌 Project Overviews
 
 This project focuses on predicting product sales using machine learning based on advertising budgets. It analyzes how spending on TV, Radio, and Newspaper advertisements influences sales and builds a regression model to estimate future sales.
 
