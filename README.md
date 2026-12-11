@@ -91,6 +91,6 @@ This project demonstrates the complete workflow of a machine learning regression
 
 ## 👨‍💻 Author
 
-**Arya Dhote**
+**Arya Rajendra Dhote**
 
 CodeAlpha Data Science Internship
